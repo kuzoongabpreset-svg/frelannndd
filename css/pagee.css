@@ -1,0 +1,252 @@
+/* RESET & GLOBAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html, body {
+    overflow-x: hidden;
+    background: linear-gradient(to right, rgb(196, 202, 202), rgb(27, 25, 25));
+}
+
+/* NAVBAR */
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 30px 100px;
+}
+
+.nav ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav ul li a {
+    text-decoration: none;
+    color: black;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav ul li a:hover {
+    color: #ff4c00;
+}
+
+.start {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100px;
+    height: 35px;
+    background-color: rgb(9, 54, 90);
+    border-radius: 10px;
+}
+
+.start a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+/* HERO / PAGE 1 */
+.page1 {
+    background-image: url(../img/carr2.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.main1 {
+    margin-left: 100px;
+    padding-bottom: 80px;
+    color: white;
+}
+
+.page1 h3 {
+    padding-top: 100px;
+    padding-bottom: 20px;
+    font-size: 1.5em;
+}
+
+.page1 h1 {
+    font-size: 2.5em;
+    line-height: 1.2;
+}
+
+.page1 p {
+    margin-top: 30px;
+    font-size: 1.1em;
+    line-height: 1.6;
+}
+
+.contact {
+    margin-top: 30px;
+    margin-bottom: 100px;
+    width: 120px;
+    height: 40px;
+    background-color: rgb(31, 56, 77);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.contact a {
+    text-decoration: none;
+    color: #f8f8f8;
+    font-weight: bold;
+}
+
+.contact:hover {
+    background-color: #1a3b55;
+}
+
+/* SERVICES NAV */
+.nav2 {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 50px 0;
+}
+
+.nav2 h3 {
+    color: rgb(121, 13, 13);
+    font-size: 1.5em;
+}
+
+#garis {
+    color: rgb(121, 13, 13);
+    font-size: 2em;
+}
+
+/* SERVICES CONTENT */
+.main2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 50px 0;
+}
+
+.satu {
+    width: 50%;
+    margin-left: 200px;
+    margin-right: 100px;
+}
+
+.satu img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.dua {
+    width: 50%;
+}
+
+.dua ul {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.dua ul li {
+    font-size: 40px;
+    font-weight: bold;
+    color: #222;
+}
+
+/* ABOUT */
+#abc {
+    text-align: center;
+    margin: 50px auto;
+    font-size: 1.2em;
+    line-height: 1.5;
+}
+
+/* PRODUK / KOLEKSI MOBIL */
+.produk-section {
+    padding: 50px 0;
+    text-align: center;
+}
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 400px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.card img {
+    width: 100%;
+    display: block;
+}
+
+.card .info {
+    padding: 20px;
+}
+
+.card .info h3 {
+    margin-bottom: 10px;
+}
+
+.card .info p {
+    color: #555;
+}
+
+/* FOOTER */
+footer {
+    background: #111;
+    color: #ddd;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+footer .logo {
+    font-size: 1.8em;
+    font-weight: bold;
+    color: #ff4c00;
+    margin-bottom: 10px;
+}
+
+footer p {
+    margin: 8px 0;
+    font-size: 0.9em;
+}
+
+footer .social-icons {
+    margin-top: 15px;
+}
+
+footer .social-icons a {
+    color: #ff4c00;
+    margin: 0 10px;
+    text-decoration: none;
+    font-size: 1.2em;
+    transition: 0.3s;
+}
+
+footer .social-icons a:hover {
+    color: #fff;
+}
